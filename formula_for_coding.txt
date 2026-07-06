@@ -1,0 +1,7 @@
+📊 Why this works
+- Grid size: 3\times 3.
+- Paths from (0,0) to (2,2) = 6 unique paths.
+- Formula check: number of paths = {m+n-2 \choose m-1}.
+For m=3,n=3: {4 \choose 2}=6. ✔
+
+

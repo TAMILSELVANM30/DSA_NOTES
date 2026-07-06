@@ -1,0 +1,13 @@
+Q1.print all the nodes at level k?
+logic fr 
+public void nodesAtLevel(Node root, ArrayList<Integer>ar,int k, int level)
+     if(root==null)
+        return ;
+     if(level==k){
+        ar.add(root.data);
+        return ;
+     }   
+     nodesAtLevel(root.left,ar,k,level+1);
+     nodesAtLevel(root.right,ar,k,level+1);
+}
+Q2.

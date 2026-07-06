@@ -1,0 +1,42 @@
+IMPORTATNT PART  OF PYTHON :
+ CODE!:
+  arr = list(map(int, input().split()))
+  print("".join(map(str, arr)))
+OUTPUT: 
+You type:
+1 0 0 0 1 0 0 1
+
+Output:
+10001001
+CODE!
+
+number to alpha:
+      use chr
+  alpha to no:
+      use ord
+  for example:
+ 
+def alphabet_to_number(letter):
+    return ord(letter.upper()) - 64
+
+def number_to_alphabet(number):
+    return chr(number + 64)
+
+# Demo
+print(alphabet_to_number('C'))  # 3
+print(number_to_alphabet(3))    # C
+
+
+output:
+  
+1
+26
+A
+Z
+
+
+
+
+
+
+

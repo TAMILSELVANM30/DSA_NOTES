@@ -1,0 +1,18 @@
+bfs||level order traversal:-search level by level 
+->so,esily implement these by using queue*
+
+
+dfs:
+->to move to depth of the tree
+
+tree traversal
+->preorder,post order,inorder traversal
+
+explanation:
+(inorder->left, root, right 
+preorder->root, left, right 
+postorder->left, right, root) 
+
+
+*Implement the program in the above concept* 
+---------------------------------------------------------------------

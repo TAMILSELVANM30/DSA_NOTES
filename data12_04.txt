@@ -1,0 +1,5 @@
+data12_04
+
+algorithm for looping in dsa
+->Floyd's cycle finding algorithm 
+  no.of Nodes from meeting point(loop detection value) to start of loop is equal to nodes from head to loop starting point 

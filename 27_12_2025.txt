@@ -1,0 +1,16 @@
+COURSE SHEDULE ,THERE ARE TWO WAYS :
+->kahn's algorithm(bfs,dfs)
+->detect loop dfs
+
+
+TEST:
+1.APPLY BFS/DFS IN  A GRID
+2.BFS ON GRID
+
+----------------------------------
+dijikstra algorithm works in :
+->only works for positive weighted graph
+->works for -ve weight directed graph(n-1 relaxation is required)
+->does not work negative weight cycle 
+->if relaxation is done nth time, these won't be any change in dist away.
+->if any changes forward ,if had negative weight cycle and bellman ford will not be used.

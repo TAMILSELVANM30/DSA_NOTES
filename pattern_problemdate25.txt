@@ -1,0 +1,94 @@
+to find the fibinocci sequence :
+
+
+this is incomplete program:
+
+class Main {
+    public static void main(String[] args) {
+        int b=10;
+        if (b==1)
+          System.out.println("0")
+        else if (b==2)
+          System.out.println("0 1")
+        else{
+          System.out.println("0 1")
+        } for (i=0;i>b;i++){
+            
+        }
+        
+        System.out.println(result);
+    }
+}
+
+---------------------------------------------------
+
+
+input :
+n=3
+output:
+3 3 3 3 3 
+3 3 2 2 3
+3 3 1 2 3
+3 3 2 2 3
+3 3 3 3 3
+
+
+explanation:
+-> each and every number in the border difference between centre and border is 1
+->centre value is k=n-2(layer 1), k=n-1(layer 2), k=n-1(layer1)or k,k+1,k+2
+
+solution:
+
+
+
+class Main {
+    public static void main(String[] args) {
+        int n=6;
+        int size=2*n-1;
+        int a = n-1,b=n-1;//position of center square pattern
+        for (int i=0;i<size;i++){
+            for (int j=0; j<size;j++){
+                int Ctox=Math.max(Math.abs(a-i),Math.abs(b-j));
+                //distance between center to eleemnt coordinates
+            System.out.print(Ctox + 1 + " ");
+            }
+        System.out.println(" ");
+            
+        }
+        
+    }
+}
+AND THEIR OUTPUT:
+6 6 6 6 6 6 6 6 6 6 6  
+6 5 5 5 5 5 5 5 5 5 6  
+6 5 4 4 4 4 4 4 4 5 6  
+6 5 4 3 3 3 3 3 4 5 6  
+6 5 4 3 2 2 2 3 4 5 6  
+6 5 4 3 2 1 2 3 4 5 6  
+6 5 4 3 2 2 2 3 4 5 6  
+6 5 4 3 3 3 3 3 4 5 6  
+6 5 4 4 4 4 4 4 4 5 6  
+6 5 5 5 5 5 5 5 5 5 6  
+6 6 6 6 6 6 6 6 6 6 6  
+--------------------------------------------------------
+INPUT:
+
+N=5
+OUTPUT:
+
+* * * * *
+*       *
+*       *
+*       *
+* * * * *
+
+
+EXPLANAION:
+
+
+
+
+
+
+
+

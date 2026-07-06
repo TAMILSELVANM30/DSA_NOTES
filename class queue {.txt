@@ -1,0 +1,35 @@
+class queue {
+    int top = -1;
+    int b=0;
+    int[] arr;
+    public queue(int n){
+        arr=new int[n];
+    }
+    boolean isfull() {
+        return top ==arr.length;
+    }
+    boolean isempty(){
+        return top<b;
+    }
+    public void push(int tm) {
+        if (isfull()) {
+            System.out.println("Queue Overflow");
+        } else {
+            top++;
+            arr[top] = tm;
+            System.out.println(tm+" has pushed");
+        }
+    }
+    public void pop(int tm){
+        if(isempty()){
+            System.out.println("Queue Underflow");
+        }
+        else{
+            b++;
+            System.out.println("popped");
+        }
+    }
+    public void peek(){
+      System.out.print(arr[top]);
+    }
+}

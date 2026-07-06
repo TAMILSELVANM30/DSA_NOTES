@@ -1,0 +1,17 @@
+**First we want to use:
+
+->import.java.util.*;
+
+--------------------------------------------------
+dynamic Array creation:
+
+->ArrayList<Integer> variable_Name=new ArrayList<>();
+--------------------------------------------
+static Arrav creation:
+
+->int[] variable_Name=new int[];
+----------------------------------------------
+Conversion of integer to string:
+
+->String variable_name= String.valueOf(integer);
+----------------------------------------------------

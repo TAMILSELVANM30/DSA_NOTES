@@ -1,0 +1,1 @@
+1.)all the node should be connected =>edge=(vertex-1)	

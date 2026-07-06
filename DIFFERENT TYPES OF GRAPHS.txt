@@ -1,0 +1,9 @@
+DIFFERENT TYPES OF GRAPHS:
+
+->disconnected graph
+->cyclic graph
+->pseudo graph
+->undirected graph
+->weighted directed graph
+->weighted undirected graph
+->Acyclic graph

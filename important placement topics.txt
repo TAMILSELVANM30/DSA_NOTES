@@ -1,0 +1,25 @@
+like a recursion:
+->Fibonacci series
+->climbing stars
+->find pairing
+->no of way to arrange tile(n cros 2  & n cros 4)
+->ncr&npr
+knapsack based:
+->0-1
+->unbounded
+->check subset sum with target
+->count of subset sum
+->equal sum  partision
+->subset with fiven difference
+->count subset with give difference(same as target sum)
+->coin change 
+->red cutting
+LCS
+->LCS
+->LPS
+->insertion for palindrome
+->deletion for palindrome
+->convert string a to b
+->shortest super sequence
+->
+**focus more on tabulation**

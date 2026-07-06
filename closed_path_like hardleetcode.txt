@@ -1,0 +1,16 @@
+class solution{
+    public static int totalpath(int i,int j,int m,int n){
+        if(i==n && j==m){
+            return 0;
+        }
+        if(i>=m-1 || j>=n-1){
+            return 1;
+        }
+        return totalpath(i+1,j,n,m)+totalpath(i,j+1,n,m);
+    }
+    public static void main(String args[]){
+        int m=3;
+        int n=3;
+        System.out.println(totalpath(0,0,m,n));
+    }
+}
