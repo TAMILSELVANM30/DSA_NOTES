@@ -1,0 +1,48 @@
+springboot:
+-> It is an enterprise-level application
+-> It is a framework
+
+
+
+api - connect with backend and databases
+rest api-
+
+----------------------
+TO check the error of the backend :
+
+1.postman api
+2.brono
+----------------------------
+API key : CRUD
+
+POST -c
+GET -r
+GUT -u
+PATCH
+DELETE -d
+
+HOW MANY WAYS TO STORE DATA ?
+ *XML
+ *JSON
+
+
+JSON
+
+{
+"NAME":"ROHIT",
+"CITY":"DELHI",
+"CONTACT":"1234"
+}
+
+XML
+
+<NAME>ROHIT</NAME>
+
+
+----------------------------------------------------------------------------------------------------------------------------
+
+
+
+application for run springboot":
+
+intelligie IDE

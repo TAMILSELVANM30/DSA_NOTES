@@ -1,0 +1,28 @@
+springboot_zip_intellgij :
+
+class file
+->apache tomcat is  a server
+->spring mvc meaning= Model View Controller:
+   where,
+       model= database
+       View= ui design
+       controller= traffic manager
+
+to chang the port of application in springboot:
+
+For application.properties (DEFAULT=8080)
+ 
+
+"spring.application.name=management
+SERVER.PORT=8000"
+
+For application.yaml
+
+""
+
+
+DIFFRENCE BETWEEN .PROPERTIES AND .YAML?
+---
+1.controller
+2.entity
+3.service are the computer does have it

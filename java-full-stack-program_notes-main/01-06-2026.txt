@@ -1,0 +1,55 @@
+01-06-2026:
+
+
+->media website
+->cloud ai 
+->JRE is need to run the java & it is a compiler and interpreter 
+->java is a high level language 
+-> jdk(it is a kit ) = jre + 
+  it contains lot of libraries to interpret the application.HERE, jre runs the jvm 
+->jvm like google virtual machine, asure virtula machine, aws virtual machine 
+->.java  is a text file which is interpreter/compile to .class file =>to run this file my machine 
+-> jre/ java sdk 
+->
+-> PATH variable of Java installation is already available in the system, and it is not to be installed 
+
+DIFFERENT TYPES OF JAVA PLATFORMS:
+
+1)java SE -java platfrom , standard edition
+2)java EE-mobile ,simbion os (n97)
+3)java ME-sensors, printer ,external devices
+4)java FX(effect)- robotics, automation, gui, embedded system
+----------------------------------------------------------------------------------------------------
+
+afternoon:
+
+-> starting point of java program is: public static void main(strings args[])
+-> iavap tools plasm
+deployment in GitHub :	
+-> blue-green technology
+-> canabey technology
+-> shadow technology
+-----------------------------------------------------------------------------------------------------------
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

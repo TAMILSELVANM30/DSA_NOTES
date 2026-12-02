@@ -1,0 +1,21 @@
+<html>
+<style>
+h1{
+font-family: "blackadder ITC";
+color:green;
+}
+#id_sel{
+color:blue;
+}
+.class_sel{
+color:pink;
+}
+
+</style>
+<body>
+<h1>come to my website</h1>
+<h2 id="id_sel">hi what is your name?</h2>
+<p class="class_sel">why are you come to this website, now your time is waste. 😊😊🥳😪
+</p>
+</body>
+</html>
